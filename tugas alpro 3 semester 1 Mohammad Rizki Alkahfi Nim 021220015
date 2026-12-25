@@ -1,0 +1,58 @@
+#include <iostream>
+//sebagai perpustakaan by mohammad rizki
+using namespace std;
+//sebagai buku by mohammad rizki
+
+int main() {
+//tipe data intenger c++ by mohammad rizky
+
+	string mahasiswa[4][4] = {
+		{"Dimas", 		"Manajemen",	 "Geliting", 	"021190094"}, 
+		{"021190091",	"Kilo Dua", 	  "Bahri", 		"Informatika"}, 
+		{"Waioti", 		"Niko",			 "021190093", 	 "Sipil"}, 
+		{"Akuntansi", 	"021190092", 	   "Tanto", 	  "Misir"} 
+	}; 	
+	cout << "Nama => Mohammad Rizky Al-Khafi " << endl;
+	cout << "Nim    => 02120015" << endl;
+	cout << "Program studi Teknik Informatika" << endl;
+	//hak cipta sepenuhnya milik Mohammad Riski Alkahfi
+	//Apabila tidak ada maka telah diganti
+	//saya tidak menerima jika dihapus dan di ganti hak cipta
+	
+	cout<<"=================================="<<endl;
+	
+	cout << "Nama 	 :" << mahasiswa[0][0] << endl;
+	//Nim : 021220015 Mohammad Rizki
+	cout << "Nim 	 :" << mahasiswa[0][3] << endl;
+	
+	//Nim : 021220015 Mohammad Rizki
+	cout << "Jurusan  :" << mahasiswa[3][0] << endl;
+	
+	//Nim : 021220015 Mohammad Rizki
+	cout << "Alamat   :"<< mahasiswa[0][2] << endl;
+	
+	cout<<"=================================="<<endl;
+	
+	cout << "Nama 	 :" << mahasiswa[2][1] << endl;
+	//masukkan cout data mahasiswa by Rizky
+	cout << "Nim   	 :" << mahasiswa[3][1] << endl;
+	//masukkan cout data mahasiswa by Rizky
+	cout << "Jurusan  :" << mahasiswa[0][1] << endl;
+	//masukkan cout data mahasiswa by Rizky
+	cout << "Alamat   :"<< mahasiswa[2][0] << endl;
+	//masukkan cout data mahasiswa by Rizky
+		cout<<"=================================="<<endl;
+	//masukkan cout data mahasiswa by Rizky
+	cout << "Nama 	 :" << mahasiswa[1][2] << endl;
+	//masukkan cout data mahasiswa by Rizky
+	cout << "Nim   	 :" << mahasiswa[2][2] << endl;
+	//masukkan cout data mahasiswa by Rizky
+	cout << "Jurusan  :" << mahasiswa[2][3] << endl;
+	//masukkan cout data mahasiswa by Rizky
+	cout << "Alamat   :"<< mahasiswa[3][3] << endl;
+	
+	cout<<"=================================="<<endl;
+	
+	return 0;
+	//makanya belajar
+}
